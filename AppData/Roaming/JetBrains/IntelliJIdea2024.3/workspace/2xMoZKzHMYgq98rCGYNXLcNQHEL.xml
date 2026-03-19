@@ -1,0 +1,412 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="java_shop" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="36iwv5lwhecsl">
+      <file>
+        <entry file="file://$PROJECT_DIR$/README.md">
+          <provider editor-type-id="split-provider[text-editor;markdown-preview-editor]" selected="true">
+            <state split_layout="SHOW_EDITOR" is_vertical_split="false">
+              <first_editor />
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"README.md","foregroundColor":-2104859,"textAttributes":{"name":"a"},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,96,10,24,105,99,111,110,115,47,77,97,114,107,100,111,119,110,80,108,117,103,105,110,46,115,118,103,18,24,105,99,111,110,115,47,101,120,112,117,105,47,109,97,114,107,100,111,119,110,46,115,118,103,26,29,111,114,103,46,105,110,116,101,108,108,105,106,46,112,108,117,103,105,110,115,46,109,97,114,107,100,111,119,110,40,-33,-55,-17,-63,-7,-1,-1,-1,-1,1,48,0]}]]></tab>
+      </file>
+      <file current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/src/main/resources/application.properties">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="44">
+              <caret line="2" column="31" lean-forward="true" selection-start-line="2" selection-start-column="31" selection-end-line="2" selection-end-column="31" />
+            </state>
+          </provider>
+        </entry>
+        <tab><![CDATA[{"tabTitle":"application.properties","foregroundColor":-9392385,"textAttributes":{"name":"a","children":[{"name":"option","attributes":{"name":"FOREGROUND","value":"70aeff"}}]},"icon":[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,84,10,20,105,99,111,110,115,47,83,112,114,105,110,103,66,111,111,116,46,115,118,103,18,26,105,99,111,110,115,47,101,120,112,117,105,47,115,112,114,105,110,103,66,111,111,116,46,115,118,103,26,24,99,111,109,46,105,110,116,101,108,108,105,106,46,115,112,114,105,110,103,46,98,111,111,116,40,-5,-40,-98,-123,1,48,0]}]]></tab>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "Properties": {
+      "usageCount": 1,
+      "lastUsed": 1747758694970
+    },
+    "Markdown": {
+      "usageCount": 1,
+      "lastUsed": 1747757359154
+    }
+  }
+}]]></component>
+  <component name="IdeDocumentHistory"><![CDATA[{
+  "changedPaths": [
+    "C:/Users/ALEXIA/BloomingGarden/java_shop/src/main/resources/application.properties"
+  ]
+}]]></component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="Markdown">
+      <summary usageCount="1" lastUsage="1747757359156" />
+    </language>
+    <language id="Properties">
+      <summary usageCount="1" lastUsage="1747758694970" />
+    </language>
+  </component>
+  <component name="MavenProjectNavigator">
+    <option name="groupStructurally" value="true" />
+    <treeState>
+      <expand />
+      <select />
+    </treeState>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="java_shop" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="java_shop" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="java_shop" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src/main}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="java_shop" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src/main}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src/main/resources}" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+          <presentation>
+            <attributes />
+            <data iconPath="expui/toolwindows/project.svg" iconPlugin="com.intellij" isLeaf="false" text="java_shop" />
+            <item name="java_shop" type="b2602c69:ProjectViewProjectNode" />
+            <presentation>
+              <attributes>
+                <map>
+                  <entry key="filePath" value="$PROJECT_DIR$" />
+                </map>
+              </attributes>
+              <data iconPath="expui/nodes/module.svg" iconPlugin="com.intellij" isLeaf="false" text="java_shop" />
+              <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop}" type="462c0819:PsiDirectoryNode" />
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/.idea" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text=".idea" />
+                <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/.idea}" type="462c0819:PsiDirectoryNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/.mvn" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text=".mvn" />
+                <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/.mvn}" type="462c0819:PsiDirectoryNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/src" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="src" />
+                <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src}" type="462c0819:PsiDirectoryNode" />
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/src/main" />
+                    </map>
+                  </attributes>
+                  <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="main" />
+                  <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src/main}" type="462c0819:PsiDirectoryNode" />
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/src/main/java" />
+                      </map>
+                    </attributes>
+                    <data iconPath="expui/nodes/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="java" />
+                    <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src/main/java}" type="462c0819:PsiDirectoryNode" />
+                  </presentation>
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/src/main/resources" />
+                      </map>
+                    </attributes>
+                    <data iconPath="expui/nodes/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="resources" />
+                    <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src/main/resources}" type="462c0819:PsiDirectoryNode" />
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/src/main/resources/application.properties" />
+                        </map>
+                      </attributes>
+                      <data iconPath="icons/expui/springBoot.svg" iconPlugin="com.intellij.spring.boot" isLeaf="true" text="application.properties" />
+                      <item name="application.properties" type="ab9368bb:PsiFileNode" />
+                    </presentation>
+                  </presentation>
+                </presentation>
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/src/test" />
+                    </map>
+                  </attributes>
+                  <data iconPath="expui/nodes/folder.svg" iconPlugin="com.intellij" isLeaf="false" text="test" />
+                  <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/src/test}" type="462c0819:PsiDirectoryNode" />
+                </presentation>
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/target" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/nodes/excludeRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="target" />
+                <item name="dir{file://C:/Users/ALEXIA/BloomingGarden/java_shop/target}" type="462c0819:PsiDirectoryNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/.gitignore" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/fileTypes/ignored.svg" iconPlugin="com.intellij" isLeaf="true" text=".gitignore" />
+                <item name=".gitignore" type="ab9368bb:PsiFileNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/mvnw" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/fileTypes/shell.svg" iconPlugin="com.intellij" isLeaf="true" text="mvnw" />
+                <item name="mvnw" type="ab9368bb:PsiFileNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/mvnw.cmd" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/fileTypes/text.svg" iconPlugin="com.intellij" isLeaf="true" text="mvnw.cmd" />
+                <item name="mvnw.cmd" type="ab9368bb:PsiFileNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/pom.xml" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/expui/maven.svg" iconPlugin="com.intellij.java" isLeaf="true" text="pom.xml" />
+                <item name="pom.xml" type="d371aba8:MavenTreeStructureProvider$MavenPomFileNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/README.md" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/expui/markdown.svg" iconPlugin="org.intellij.plugins.markdown" isLeaf="true" text="README.md" />
+                <item name="README.md" type="ab9368bb:PsiFileNode" />
+              </presentation>
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="expui/nodes/library.svg" iconPlugin="com.intellij" isLeaf="false" text="External Libraries" />
+              <item name="External Libraries" type="cb654da1:ExternalLibrariesNode" />
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="expui/fileTypes/scratches.svg" iconPlugin="com.intellij" isLeaf="false" text="Scratches and Consoles" />
+              <item name="Scratches and Consoles" type="b85a3e1f:ScratchTreeStructureProvider$MyProjectNode" />
+            </presentation>
+          </presentation>
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="RunConfigurationStartHistory">
+    <history>
+      <element setting="Spring Boot.BackendApplication" />
+    </history>
+  </component>
+  <component name="TimeTrackingManager">
+    <option name="totallyTimeSpent" value="1214000" />
+  </component>
+  <component name="ToolWindowManager">
+    <layoutV2>
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.32975262" />
+      <window_info id="Commit" order="1" weight="0.25" />
+      <window_info id="Structure" order="2" side_tool="true" weight="0.25" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Problems" order="1" />
+      <window_info anchor="bottom" id="Problems View" order="2" />
+      <window_info anchor="bottom" id="Terminal" order="3" />
+      <window_info anchor="bottom" id="Run" order="4" visible="true" weight="0.3302696" />
+      <window_info anchor="bottom" id="Services" order="4" />
+      <window_info anchor="bottom" id="Build" order="4" weight="0.3302696" />
+      <window_info anchor="right" content_ui="combo" id="Notifications" order="0" weight="0.25" />
+      <window_info anchor="right" id="AIAssistant" order="1" weight="0.25" />
+      <window_info anchor="right" id="Database" order="2" weight="0.25" />
+      <window_info anchor="right" id="Gradle" order="3" weight="0.25" />
+      <window_info anchor="right" id="Maven" order="4" weight="0.25" />
+      <unified_weights bottom="0.3302696" left="0.32975262" />
+    </layoutV2>
+    <recentWindows>
+      <value>Project</value>
+      <value>Run</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="549" y="155" key="FileChooserDialogImpl" timestamp="1747757493091">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="549" y="155" key="FileChooserDialogImpl/0.0.1536.816@0.0.1536.816" timestamp="1747757493091" />
+    <state width="1454" height="227" key="GridCell.Tab.0.bottom" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.0.bottom/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.0.center" timestamp="1747757998482">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.0.center/0.0.1536.816@0.0.1536.816" timestamp="1747757998482" />
+    <state width="1454" height="227" key="GridCell.Tab.0.left" timestamp="1747757998482">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.0.left/0.0.1536.816@0.0.1536.816" timestamp="1747757998482" />
+    <state width="1454" height="227" key="GridCell.Tab.0.right" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.0.right/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.1.bottom" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.1.bottom/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.1.center" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.1.center/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.1.left" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.1.left/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.1.right" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.1.right/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.2.bottom" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.2.bottom/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.2.center" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.2.center/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.2.left" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.2.left/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.2.right" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.2.right/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.3.bottom" timestamp="1747757998484">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.3.bottom/0.0.1536.816@0.0.1536.816" timestamp="1747757998484" />
+    <state width="1454" height="227" key="GridCell.Tab.3.center" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.3.center/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.3.left" timestamp="1747757998483">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.3.left/0.0.1536.816@0.0.1536.816" timestamp="1747757998483" />
+    <state width="1454" height="227" key="GridCell.Tab.3.right" timestamp="1747757998484">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.3.right/0.0.1536.816@0.0.1536.816" timestamp="1747757998484" />
+    <state width="1454" height="227" key="GridCell.Tab.4.bottom" timestamp="1747757998484">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.4.bottom/0.0.1536.816@0.0.1536.816" timestamp="1747757998484" />
+    <state width="1454" height="227" key="GridCell.Tab.4.center" timestamp="1747757998484">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.4.center/0.0.1536.816@0.0.1536.816" timestamp="1747757998484" />
+    <state width="1454" height="227" key="GridCell.Tab.4.left" timestamp="1747757998484">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.4.left/0.0.1536.816@0.0.1536.816" timestamp="1747757998484" />
+    <state width="1454" height="227" key="GridCell.Tab.4.right" timestamp="1747757998484">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="1454" height="227" key="GridCell.Tab.4.right/0.0.1536.816@0.0.1536.816" timestamp="1747757998484" />
+    <state x="249" y="0" key="SettingsEditor" timestamp="1747757440063">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="249" y="0" key="SettingsEditor/0.0.1536.816@0.0.1536.816" timestamp="1747757440063" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/README.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SHOW_EDITOR" is_vertical_split="false">
+          <first_editor />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/main/resources/application.properties">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="44">
+          <caret line="2" column="31" lean-forward="true" selection-start-line="2" selection-start-column="31" selection-end-line="2" selection-end-column="31" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+  <component name="masterDetails">
+    <states>
+      <state key="ArtifactsStructureConfigurable.UI">
+        <settings>
+          <artifact-editor />
+        </settings>
+      </state>
+      <state key="FacetStructureConfigurable.UI" />
+      <state key="GlobalLibrariesConfigurable.UI" />
+      <state key="JdkListConfigurable.UI" />
+      <state key="ModuleStructureConfigurable.UI" />
+      <state key="ProjectLibrariesConfigurable.UI" />
+    </states>
+  </component>
+</project>
